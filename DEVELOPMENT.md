@@ -21,7 +21,7 @@ This document contains the technical details a developer needs to navigate Mouse
 - [Build internals](#build-internals)
 - [Desktop shortcut (Windows)](#desktop-shortcut-windows)
 - [Debugging tips](#debugging-tips)
-
+ 
 ## Development setup
 
 Install the project dependencies before running the app or test suite. Do not rely on the system Python unless it already has the requirements installed.
